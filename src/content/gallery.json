@@ -1,6 +1,191 @@
 {
   "photos": [
     {
+      "src": "/images/rhr/shingle-16.jpg",
+      "title": "Stone Home Front Gable Shingle Roof",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/metal-17.jpg",
+      "title": "Black Standing Seam Metal on a Log Cabin",
+      "category": "metal"
+    },
+    {
+      "src": "/images/rhr/shingle-17.jpg",
+      "title": "Timber-Frame Lodge Shingle Roof",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-18.jpg",
+      "title": "Shingle Roof over a Pool Patio",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/metal-21.jpg",
+      "title": "Metal Roof Log Cabin in the Pines",
+      "category": "metal"
+    },
+    {
+      "src": "/images/rhr/shingle-38.jpg",
+      "title": "Church Sanctuary Shingle Roof",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/crew-nailing.jpg",
+      "title": "Crew Nailing Architectural Shingles",
+      "category": "crew"
+    },
+    {
+      "src": "/images/rhr/shingle-25.jpg",
+      "title": "Brick Cottage Charcoal Shingle Roof",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-20.jpg",
+      "title": "Hip Roof in Weathered Wood Shingles",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/metal-20.jpg",
+      "title": "Standing Seam Metal and Wood Gable",
+      "category": "metal"
+    },
+    {
+      "src": "/images/rhr/shingle-19.jpg",
+      "title": "Weathered Wood Shingles over a Patio",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-33.jpg",
+      "title": "Log Lodge Shingle Roof and Dormers",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-24.jpg",
+      "title": "Brick Ranch Brown Architectural Shingles",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/metal-18.jpg",
+      "title": "Black Metal Roof along the Cabin",
+      "category": "metal"
+    },
+    {
+      "src": "/images/rhr/shingle-23.jpg",
+      "title": "Shingle Roof over a Carport",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/crew-church.jpg",
+      "title": "Crew on a Church Shingle Roof",
+      "category": "crew"
+    },
+    {
+      "src": "/images/rhr/shingle-21.jpg",
+      "title": "Brick Home Hip Shingle Roof",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-22.jpg",
+      "title": "Stone and Brick Shingle Roof",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-26.jpg",
+      "title": "Charcoal Shingle Roof and Chimney",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-27.jpg",
+      "title": "Charcoal Shingles on a Brick Home",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-28.jpg",
+      "title": "Charcoal Shingle Roof and Brick Chimney",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-29.jpg",
+      "title": "Charcoal Architectural Shingles and Gable",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-30.jpg",
+      "title": "Front Porch Shingle Roof",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-31.jpg",
+      "title": "Ranch Home Shingle Roof and Porch",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-32.jpg",
+      "title": "Garage Shingle Roof",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-34.jpg",
+      "title": "Log Lodge Shingle Roof",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-35.jpg",
+      "title": "Log Home Architectural Shingle Roof",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-36.jpg",
+      "title": "Log Home Shingle Roof and Porch",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-37.jpg",
+      "title": "Log Home Shingle Roof and Open Porch",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-39.jpg",
+      "title": "Church Steeple and Shingle Roof",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-40.jpg",
+      "title": "Church Complex Shingle Valley",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-41.jpg",
+      "title": "Architectural Shingles and Roof Vents",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-42.jpg",
+      "title": "Brick Apartment Building Shingle Roof",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-43.jpg",
+      "title": "Commercial Shingle Roof and Turbine Vents",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/shingle-44.jpg",
+      "title": "Commercial Shingle Roof and Vents",
+      "category": "shingle"
+    },
+    {
+      "src": "/images/rhr/metal-19.jpg",
+      "title": "Standing Seam Metal Log Home",
+      "category": "metal"
+    },
+    {
+      "src": "/images/rhr/crew-ridge.jpg",
+      "title": "Shingle Installation along the Ridge",
+      "category": "crew"
+    },
+    {
       "src": "/images/rhr/slider-img1.png",
       "title": "Forest Green Metal Roof on Log Cabin",
       "category": "metal"
